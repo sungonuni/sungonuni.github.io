@@ -13,9 +13,9 @@ I'm currently focusing on Efficient AI, particularly in enhancing **Memory Effic
 
 Research Keywords
 -----
-- Low-Precision Training ([A01](#A01), [A02](#A02), [C03](#C03), [P01](#P01), [P05](#P05))
+- Low-Precision Training ([A01](#A01), [C03](#C03), [C04](#C04), [P01](#P01), [P05](#P05))
 - Low-Precision Inference ([C01](#C01), [C02](#C02), [P02](#P02))
-- KV Cache Compression via Low-rank Approximation ([P04](#P04), [PT01](#PT01))
+- KV Cache Compression via Low-rank Approximation ([C05](#C05), [P04](#P04), [PT01](#PT01))
 - Parameter Efficient Fine-tuning of LLMs ([P03](#P03))
 - HW–SW Co-design via Kernel Optimization ([P01](#P01), [P02](#P02), [P04](#P04), [P05](#P05))
 
@@ -23,6 +23,7 @@ Research Keywords
 
 News
 -----
+- [Dec. 18, 2026] 2 papers have been accepted to [**ICLR 2027**](https://iclr.cc/).
 - [Nov. 03, 2025] I've joined [**AMD**](https://www.amd.com/) as a Research Associate.
 - [Oct. 21, 2025] I've been selected as a **Winner** of [**Qualcomm Innovation Fellowship Korea**](https://www.qualcomm.com/research/university-relations/innovation-fellowship).
 - [Oct. 01, 2025] I've been selected for the [**BK21 Outstanding Graduate Student International Training Scholarship**](https://bk21four.nrf.re.kr/) by the Ministry of Science and ICT, South Korea.
@@ -33,10 +34,15 @@ News
 
 Publications
 -----
-<a id="A02"></a>
-- **[A02]** [AdaHOP: Fast and Accurate Low-Precision Training via Outlier-Pattern-Aware Rotation](https://arxiv.org/abs/2604.02525)  
+<a id="C05"></a>
+- **[C05]** LoGIK: Accelerating SVD Approximation with Low-Precision Gram Iterative Krylov  
+**Seonggon Kim**, Taehyeon Kim, Eunhyeok Park  
+International Conference on Learning Representations (**ICLR 2027**), San Francisco.
+
+<a id="C04"></a>
+- **[C04]** [AdaHOP: Fast and Accurate Low-Precision Training via Outlier-Pattern-Aware Rotation](https://arxiv.org/abs/2604.02525)  
 **Seonggon Kim**, Alireza Khodamoradi, Pranathi Vasireddy, Kristof Denolf, Eunhyeok Park  
-arXiv 2604.
+International Conference on Learning Representations (**ICLR 2027**), San Francisco.
 
 <a id="C03"></a>
 - **[C03]** [HOT: Hadamard-based Optimized Training](https://arxiv.org/abs/2503.21261)  
@@ -77,7 +83,7 @@ Advanced Micro Devices
   - Conducted research on Low-Precision (MXFP4) Training on the AMD CDNA4 architecture.
   - Implemented **ROCm kernel** for training acceleration.
   - Achieved **3.6X memory compression, 1.46X acceleration** over BF16.
-  - Published in [A02](#A02).
+  - Published in [C04](#C04).
 
 <a id="P04"></a>
 - **[P04]** Solutions for slow SVD approximation problem of KV Cache compression, Feb. 2025 - Present  
@@ -86,7 +92,7 @@ POSTECH
   - Implemented **CUDA kernel** for SVD approximation acceleration.
   - Achieved **5.1X acceleration and 95% similarity** with exact SVD operation.
   - Filed as a **Korean patent** application [PT01](#PT01).
-  - This work is currently under review.
+  - Published in [C05](#C05).
 
 <a id="P03"></a>
 - **[P03]** Solutions for misaligned weight initialization problem of LoRA finetuning, Jun. 2025 - Present  
