@@ -90,7 +90,7 @@ Advanced Micro Devices
 POSTECH
   - Conducted research on the slow SVD approximation problem during KV Cache compression.
   - Implemented **CUDA kernel** for SVD approximation acceleration.
-  - Achieved **5.1X acceleration and 95% similarity** with exact SVD operation.
+  - Achieved **10.22X acceleration and 99.9% similarity** with exact SVD operation.
   - Filed as a **Korean patent** application [PT01](#PT01).
   - Published in [C05](#C05).
 
